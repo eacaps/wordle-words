@@ -492,6 +492,7 @@
     "DONOR",
     "DONUT",
     "DOPEY",
+    "DORKY",
     "DOUBT",
     "DOUGH",
     "DOWDY",
@@ -1312,6 +1313,7 @@
     "QUOTE",
     "RABID",
     "RACER",
+    "RADAR",
     "RADIO",
     "RAINY",
     "RAISE",
@@ -1965,5 +1967,5 @@
     "ZEBRA",
     "ZESTY"
   ],
-  "lastUpdated": "2026-12-02"
+  "lastUpdated": "2026-12-03"
 }
