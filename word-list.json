@@ -1345,6 +1345,7 @@
     "RELAX",
     "RELAY",
     "RELIC",
+    "REMAP",
     "REMIT",
     "REMIX",
     "RENEW",
@@ -1975,5 +1976,5 @@
     "ZESTY",
     "ZILCH"
   ],
-  "lastUpdated": "2026-12-12"
+  "lastUpdated": "2026-12-14"
 }
