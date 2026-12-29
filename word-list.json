@@ -803,6 +803,7 @@
     "GUIDE",
     "GUILD",
     "GUILE",
+    "GUILT",
     "GUISE",
     "GULLY",
     "GUMBO",
@@ -1519,6 +1520,7 @@
     "SLATE",
     "SLEEK",
     "SLEEP",
+    "SLEET",
     "SLICE",
     "SLICK",
     "SLIDE",
@@ -1987,5 +1989,5 @@
     "ZESTY",
     "ZILCH"
   ],
-  "lastUpdated": "2026-12-27"
+  "lastUpdated": "2026-12-28"
 }
